@@ -12,7 +12,7 @@ This tutorial outlines the process of assigning security groups to users in Entr
 attachments/assets/a3cab2e0-2571-460d-ac6e-d5b884f2d1e9" /> 
 </p> 
 <p> 
-Assigned HR-Staff-SecGroup to user Chris Walker. 
+Assigned HR-Staff-SecGroup to user Denzel Washington. 
 </p> 
 <br /> 
 <p> 
@@ -20,6 +20,6 @@ Assigned HR-Staff-SecGroup to user Chris Walker.
 attachments/assets/e4cfbd3d-7eef-4179-a571-7d96e3163ec0" /> 
 </p> 
 <p> 
-Assigned Sales-Team-SecGroup to user Jordan Lee. 
+Assigned Sales-Team-SecGroup to user Daffy Duck. 
 </p> 
 <br /> 
